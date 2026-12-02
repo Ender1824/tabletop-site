@@ -1,0 +1,68 @@
+/* Tabletop Cards: dark felt, system type, one gold accent, soft panels. No external fonts or scripts. */
+:root{--accent:#f2c14e;--accent-deep:#d9a52c;--text:#f3f1ea;--muted:#b4bdb6;--body:#d4dad5;--ink:#0b1a13;--felt:#12402a;
+  --panel:rgba(255,255,255,.06);--line:rgba(255,255,255,.13)}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--ink);color:var(--text);
+  font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:48px 16px;overflow-x:hidden;
+  background:radial-gradient(ellipse 80% 50% at 50% -5%,rgba(46,140,88,.45),transparent 70%),var(--ink)}
+main{max-width:560px;width:100%;text-align:center}
+a{color:var(--accent)}
+a:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--accent);color:#111;padding:8px 14px;border-radius:8px;font-weight:600}
+.skip:focus{left:8px}
+
+/* Home */
+.mark{display:flex;justify-content:center;gap:0;margin:0 auto 22px;height:112px}
+.mark span{width:64px;height:92px;border-radius:10px;background:#fbfaf6;border:1px solid rgba(0,0,0,.2);
+  box-shadow:0 10px 28px rgba(0,0,0,.55);display:flex;align-items:flex-start;justify-content:flex-start;
+  padding:6px 8px;font:700 22px/1 -apple-system,sans-serif;color:#1b1b1b;margin:0 -10px}
+.mark span.red{color:#c8283a}
+.mark span:nth-child(1){transform:rotate(-14deg) translateY(10px)}
+.mark span:nth-child(2){transform:rotate(-4deg)}
+.mark span:nth-child(3){transform:rotate(6deg) translateY(2px)}
+.mark span:nth-child(4){transform:rotate(15deg) translateY(12px)}
+h1{font:700 clamp(38px,10vw,54px)/1.05 -apple-system,BlinkMacSystemFont,"SF Pro Display",sans-serif;margin:0;letter-spacing:-.02em}
+.slogan{font:600 clamp(19px,4.8vw,22px)/1.3 -apple-system,sans-serif;color:var(--accent);margin:10px 0 0}
+p.lead{margin:20px auto 26px;max-width:32em;color:var(--muted)}
+p.lead strong{color:var(--text)}
+.btn{display:block;width:100%;padding:15px 20px;border-radius:999px;font-weight:600;text-decoration:none;margin:12px 0;text-align:center}
+.btn.primary{background:var(--accent);color:#16130a}
+.btn.primary:hover{background:var(--accent-deep)}
+.btn.secondary{background:var(--panel);color:var(--text);border:1px solid var(--line)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+ol.steps{text-align:left;color:var(--muted);margin:26px auto 0;padding-left:1.3em;max-width:30em}
+ol.steps li{margin:6px 0}
+ol.steps li strong{color:var(--text)}
+h2.features-title{font:700 22px/1.3 -apple-system,sans-serif;margin:40px 0 12px;text-align:left}
+ul.features{list-style:none;padding:0;margin:0;text-align:left;display:grid;gap:10px}
+ul.features li{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px 16px;color:var(--muted)}
+ul.features li strong{color:var(--text)}
+
+/* Long-form pages (privacy, support) */
+main.doc{max-width:700px;text-align:left}
+main.doc h1{font-size:clamp(32px,8vw,44px);margin:0 0 6px}
+main.doc h2{font:700 21px/1.3 -apple-system,sans-serif;margin:34px 0 8px}
+main.doc h3{font:600 17px/1.3 -apple-system,sans-serif;margin:20px 0 4px}
+main.doc p,main.doc li{color:var(--body)}
+main.doc li{margin:6px 0}
+main.doc strong{color:var(--text)}
+main.doc .updated{color:var(--muted);font-size:14px;margin:0 0 26px}
+main.doc .summary{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:14px 18px}
+main.doc details{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px 16px;margin:10px 0}
+main.doc summary{cursor:pointer;font-weight:600;color:var(--text)}
+main.doc details p{margin:10px 0 2px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:22px 0}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px 16px}
+.tile b{display:block;color:var(--text)}
+.tile span{color:var(--muted);font-size:15px}
+.contact{margin:34px 0 0;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px;color:var(--body)}
+code{font:15px ui-monospace,SFMono-Regular,Menlo,monospace;background:rgba(255,255,255,.08);padding:1px 5px;border-radius:5px}
+nav.top{margin:0 0 28px;font-size:15px}
+nav.top a{text-decoration:none}
+
+footer{margin-top:40px;font-size:13px;color:#8d978f;text-align:center}
+footer a{color:var(--muted);margin:0 8px}
+
+@media (prefers-reduced-motion:no-preference){.btn{transition:background .15s}}
