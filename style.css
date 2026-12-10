@@ -49,6 +49,8 @@ p{margin:0}
 .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin:32px 0 0}
 .store-pill{display:inline-flex;align-items:center;gap:10px;background:var(--cream);color:#111;border-radius:14px;padding:9px 18px 9px 14px;
   font:650 20px/1 var(--sans)}
+.store-pill{text-decoration:none;transition:transform .15s}
+.store-pill:hover{transform:translateY(-1px)}
 .store-pill svg{width:26px;height:26px;fill:#111}
 .store-pill small{display:block;font:500 11px/1.2 var(--sans);margin:0 0 3px;color:#444}
 .facts{display:flex;flex-wrap:wrap;gap:10px 28px;list-style:none;padding:0;margin:38px 0 0;color:var(--muted);font-size:15px}
